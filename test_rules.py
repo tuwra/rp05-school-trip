@@ -6,7 +6,8 @@ from rules import booking_status, can_book
 # YOUR TEST CASES
 # Each line is one test case (see 2.2 in the workbook).
 # Write the inputs, then the expected result, then # and the case ID.
-# Add TC1-TC2 to LIMIT_CASES and TC3-TC4 to SPECIAL_CASES.
+    (44, 5, "booked"),  # TC1
+    (45, 5, "waiting_list"),  # TC2
 # ------------------------------------------------------------
 
 # can_book(booked_seats, days_before_trip)  ->  "booked", "waiting_list" or "closed"
