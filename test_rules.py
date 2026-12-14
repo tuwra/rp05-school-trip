@@ -6,21 +6,21 @@ from rules import booking_status, can_book
 # YOUR TEST CASES
 # Each line is one test case (see 2.2 in the workbook).
 # Write the inputs, then the expected result, then # and the case ID.
-    (44, 5, "booked"),  # TC1
-    (45, 5, "waiting_list"),  # TC2
+# Add TC1-TC2 to LIMIT_CASES and TC3-TC4 to SPECIAL_CASES.
 # ------------------------------------------------------------
 
 # can_book(booked_seats, days_before_trip)  ->  "booked", "waiting_list" or "closed"
 LIMIT_CASES = [
     (20, 10, "booked"),  # example: normal booking
-    # add TC1 and TC2 here, one per line
+    (44, 5, "booked"),  # TC1
+    (45, 5, "waiting_list"),  # TC2
 ]
 
 # booking_status(has_consent, hours_since_booking)  ->  "confirmed", "held" or "cancelled"
 SPECIAL_CASES = [
     (True, 5, "confirmed"),  # example: consent given
-    (False, 47, "held"), # TC3
-    (False, 48, "cancelled"), # TC4
+    (False, 47, "held"),  # TC3
+    (False, 48, "cancelled"),  # TC4
 ]
 
 
